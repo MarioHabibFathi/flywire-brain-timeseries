@@ -24,6 +24,19 @@ Modern sequence models (LSTMs, TCNs, Transformers) rely on dense, homogeneous la
 
 ---
 
+## Research Intuition & Core Hypothesis: Why a Biological Brain for Time Series?
+
+Many dominant deep time-series architectures (`ResNet`, `InceptionTime`, 1D-adapted ConvNets, and patch-based Transformers) originated as **spatial 2D Computer Vision** or **discrete-token NLP** backbones that were retrofitted onto continuous 1D temporal signals.
+
+This project starts from a fundamentally different intuition:
+
+1. **Brains Are Native 1D Temporal Signal Processors:** Biological nervous systems did not evolve to process static pixel grids or pre-tokenized text windows—they evolved specifically to process **continuous, noisy, real-time 1D and multichannel temporal signals** (spike trains, graded synaptic potentials, oscillatory rhythms, and delayed recurrent feedback) under strict energy and latency budgets.
+2. **Anatomical Specialisation Across 79 Neuropils:** The adult *Drosophila* brain (`FlyWire v783`) is not a uniform recurrent layer. Its `79` neuropils and `11` super-regions evolved specialized circuit motifs for distinct temporal computations—fast sensory filtering in the Antennal Lobe (`AL_AMM`) and Optic Lobes (`OL`), sparse high-dimensional associative expansion and dopaminergic three-factor plasticity in the Mushroom Body (`MB`), ring-attractor and temporal integration dynamics in the Central Complex (`CX`), and premotor control in `VMNP`/`GNATH`.
+3. **The Hypothesis:** If biological connectomes evolved specifically for temporal signal communication across specialized regions, then real FlyWire circuits—paired with biologically grounded reward mechanisms (active stopping, local dopaminergic plasticity, and dynamic region routing)—may offer a stronger native **structural inductive bias** on key classes of time-series problems than random recurrent graphs or architectures adapted from 2D vision.
+4. **Why Open-Source Community Exploration Is Essential:** Testing this hypothesis rigorously across `79` neuropils (and their combinations), `6` RL/plasticity strategies, `4` topology-matched null controls, and hundreds of classification, early-decision, and non-stationary forecasting benchmarks spans a combinatorial space far too vast for one researcher on a single workstation to exhaust alone. `biocrrl` is therefore built as an **open, falsifiable research workbench**—complete with degree- and Dale-preserving null surrogates and permutation controls—so laboratories and researchers everywhere can explore, challenge, and map which biological circuits excel on which temporal signals.
+
+---
+
 ## Current Project Status: What Is Ready to Use
 
 This repository is an **active, fully functional research software release** (`446` automated unit, parity, RL-integrity, and UI tests passing). Additional large-scale empirical analyses and extensions are being added iteratively.
