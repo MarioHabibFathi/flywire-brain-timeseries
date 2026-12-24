@@ -1,0 +1,123 @@
+version: "14.4.0"
+
+super_regions:
+  CX:
+    - EB
+    - FB
+    - PB
+    - "NO"
+  MB:
+    - MB_CA_L
+    - MB_CA_R
+    - MB_PED_L
+    - MB_PED_R
+    - MB_VL_L
+    - MB_VL_R
+    - MB_ML_L
+    - MB_ML_R
+  AL_AMM:
+    - AL_L
+    - AL_R
+    - AMMC_L
+    - AMMC_R
+  LX:
+    - LH_L
+    - LH_R
+    - BU_L
+    - BU_R
+    - LAL_L
+    - LAL_R
+  OL:
+    - LA_L
+    - LA_R
+    - ME_L
+    - ME_R
+    - LO_L
+    - LO_R
+    - LOP_L
+    - LOP_R
+    - AME_L
+    - AME_R
+  SNP:
+    - SMP_L
+    - SMP_R
+    - SLP_L
+    - SLP_R
+    - SIP_L
+    - SIP_R
+    - SCL_L
+    - SCL_R
+    - ICL_L
+    - ICL_R
+  INP:
+    - CRE_L
+    - CRE_R
+    - IB_L
+    - IB_R
+    - ATL_L
+    - ATL_R
+  VLNP:
+    - AOTU_L
+    - AOTU_R
+    - AVLP_L
+    - AVLP_R
+    - PVLP_L
+    - PVLP_R
+    - PLP_L
+    - PLP_R
+    - WED_L
+    - WED_R
+  VMNP:
+    - VES_L
+    - VES_R
+    - EPA_L
+    - EPA_R
+    - GOR_L
+    - GOR_R
+    - SPS_L
+    - SPS_R
+    - IPS_L
+    - IPS_R
+  PENP:
+    - CAN_L
+    - CAN_R
+    - FLA_L
+    - FLA_R
+    - PRW
+    - SAD
+  GNATH:
+    - GNG
+    - GA_L
+    - GA_R
+    - OCG
+    - UNASGD
+
+sensory_periphery:
+  olfactory:
+    - AL_L
+    - AL_R
+  mechanosensory:
+    - AMMC_L
+    - AMMC_R
+  visual:
+    - LA_L
+    - LA_R
+    - ME_L
+    - ME_R
+    - AME_L
+    - AME_R
+  excluded_deep_optic:
+    - LO_L
+    - LO_R
+    - LOP_L
+    - LOP_R
+  relay_fallback:
+    - BU_L
+    - BU_R
+    - LAL_L
+    - LAL_R
+
+associative_feedback_super_regions:
+  - MB
+  - CX
+  - SNP

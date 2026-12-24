@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biocrrl"
+version = "14.4.0"
+description = "Biologically-constrained Connectome Reservoir Reinforcement Learning for Time Series"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mario Habib Fathi" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26,<2.1",
+    "scipy>=1.13",
+    "scikit-learn>=1.5",
+    "pydantic>=2.7",
+    "pandas>=2.1",
+    "pyarrow",
+    "pyyaml",
+    "safetensors",
+    "torch>=2.2",
+]
+
+[project.optional-dependencies]
+tensorflow = ["tensorflow"]
+tracking = ["tensorboard", "mlflow"]
+nulls = ["numba>=0.60"]
+rl = ["gymnasium>=1.0"]
+ui = ["streamlit>=1.38"]
+benchmarks = ["aeon"]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["biocrrl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

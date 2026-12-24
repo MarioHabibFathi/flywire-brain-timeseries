@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you find this framework useful in your research or teaching, a citation is warmly appreciated."
+type: software
+title: "Bio-CR-RL: FlyWire Connectome Reservoir Computing and Reinforcement Learning for Time Series"
+version: "14.5.0"
+date-released: "2026-12-24"
+license: MIT
+repository-code: "https://github.com/MarioHabibFathi/flywire-brain-timeseries"
+url: "https://github.com/MarioHabibFathi/flywire-brain-timeseries"
+authors:
+  - given-names: "Mario Habib"
+    family-names: "Fathi"
+keywords:
+  - flywire
+  - connectome
+  - drosophila
+  - time-series
+  - reinforcement-learning
+  - reservoir-computing
+  - synaptic-plasticity
+  - computational-neuroscience
+  - pytorch
+  - tensorflow

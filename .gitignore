@@ -1,0 +1,62 @@
+# Internal research notes, audit reports & conversation logs (never push to GitHub)
+Conversation/
+exports/
+
+# Quarantined v0 prototype (preserved locally only)
+legacy_prototype/
+
+# Virtual environments, secrets & local temp/pip caches (keep off git & off C:\)
+.venv/
+venv/
+.env
+.env.*
+.tmp/
+.pip_cache/
+
+# Python bytecode & packaging build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# Test, type-checker & linter caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Runtime artifacts, checkpoints & experiment tracking stores
+artifacts/
+mlruns/
+mlartifacts/
+tensorboard_logs/
+*.biocrrl
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# Large raw connectome tables, extracted circuit caches & downloaded benchmarks
+# Note: lightweight metadata under data/reference/ and configs/taxonomy/ IS tracked.
+data/connectome/*.feather
+data/connectome/annotations_schlegel2024/*.tsv
+data/connectome/cache/
+data/connectome/cache_v14/
+data/aeon_cache/
+data/monash/
+data/ucr/
+data/uea/
+data/benchmarks/
+*.npz
+*.memmap
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
